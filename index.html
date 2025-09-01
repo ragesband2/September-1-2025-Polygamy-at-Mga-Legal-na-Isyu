@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy at Mga Legal na Isyu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .table-container {
+            padding: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 20px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background-color: #f8f9fa;
+            font-weight: bold;
+            color: #555;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        tr {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        tr:hover {
+            background-color: #f1f8ff;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .image-cell img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: all 0.5s ease;
+            filter: saturate(1);
+        }
+
+        .content-cell {
+            padding-left: 20px;
+        }
+
+        .section-title {
+            color: #667eea;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .highlight {
+            background-color: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        .glow-effect {
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 0 10px #667eea; }
+            to { box-shadow: 0 0 20px #667eea, 0 0 30px #667eea; }
+        }
+
+        .color-cycle {
+            animation: colorCycle 4s infinite;
+        }
+
+        @keyframes colorCycle {
+            0% { filter: hue-rotate(0deg); }
+            25% { filter: hue-rotate(90deg); }
+            50% { filter: hue-rotate(180deg); }
+            75% { filter: hue-rotate(270deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+
+        .voice-button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-top: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .voice-button:hover {
+            background: #5a67d8;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            table {
+                display: block;
+                overflow-x: auto;
+            }
+            
+            th, td {
+                min-width: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Polygamy at Mga Legal na Isyu</h1>
+            <p class="subtitle">Isang Detalyadong Pag-aaral ng Batas at Emosyonal na Impakto</p>
+        </header>
+
+        <div class="table-container">
+            <table id="issuesTable">
+                <thead>
+                    <tr>
+                        <th>Tema</th>
+                        <th>Detalye</th>
+                        <th>Visual</th>
+                        <th>Aksyon</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Polygamy Section -->
+                    <tr data-section="polygamy">
+                        <td><span class="section-title">Polygamy (Maraming Kasal)</span></td>
+                        <td>
+                            <p><strong>Ilegal sa Pilipinas:</strong> Ayon sa Art. 349, Revised Penal Code.</p>
+                            <p><strong>Parusa:</strong> 6-12 taon na pagkakakulong.</p>
+                            <button class="voice-button" onclick="speakText('Polygamy ay ilegal sa Pilipinas. Ayon sa Art. 349 ng Revised Penal Code, ang parusa ay 6 hanggang 12 taon na pagkakakulong.')">Ibosesen</button>
+                        </td>
+                        <td class="image-cell">
+                            <img src="https://picsum.photos/seed/polygamy1/400/300.jpg" alt="Polygamy Visual" class="polygamy-image">
+                        </td>
+                        <td>
+                            <button class="voice-button" onclick="showDetails('polygamy')">Ipakita Detalye</button>
+                        </td>
+                    </tr>
+
+                    <!-- Adultery Section -->
+                    <tr data-section="adultery">
+                        <td><span class="section-title">Adultery (Kasalang Babae)</span></td>
+                        <td>
+                            <p><strong>Parusa:</strong> 2 taon, 4 buwan, 1 araw – 6 taon.</p>
+                            <p><strong>Mga Katangian:</strong> Maaaring ikukulong kahit isang beses lang na pagtatalik.</p>
+                            <button class="voice-button" onclick="speakText('Adultery ay may parusa na 2 taon, 4 buwan, 1 araw hanggang 6 taon. Maaari ring ikukulong kahit isang beses lang na pagtatalik.')">Ibosesen</button>
+                        </td>
+                        <td class="image-cell">
+                            <img src="https://picsum.photos/seed/adultery1/400/300.jpg" alt="Adultery Visual" class="adultery-image">
+                        </td>
+                        <td>
+                            <button class="voice-button" onclick="showDetails('adultery')">Ipakita Detalye</button>
+                        </td>
+                    </tr>
+
+                    <!-- Concubinage Section -->
+                    <tr data-section="concubinage">
+                        <td><span class="section-title">Concubinage (Kasalang Lalaki)</span></td>
+                        <td>
+                            <p><strong>Parusa:</strong> 6 buwan – 4 taon + destierro (pagpapatapon).</p>
+                            <p><strong>Kahirapan:</strong> Hindi madaling ikukulong kung walang ebidensya (e.g., walang testigo, video).</p>
+                            <button class="voice-button" onclick="speakText('Concubinage ay may parusa na 6 buwan hanggang 4 taon plus destierro. Hindi madaling ikukulong kung walang ebidensya tulad ng testigo o video.')">Ibosesen</button>
+                        </td>
+                        <td class="image-cell">
+                            <img src="https://picsum.photos/seed/concubinage1/400/300.jpg" alt="Concubinage Visual" class="concubinage-image">
+                        </td>
+                        <td>
+                            <button class="voice-button" onclick="showDetails('concubinage')">Ipakita Detalye</button>
+                        </td>
+                    </tr>
+
+                    <!-- Risks Section -->
+                    <tr data-section="risks">
+                        <td><span class="section-title">Mga Risko ng Polygamy/Concubinage</span></td>
+                        <td>
+                            <ul style="padding-left: 20px;">
+                                <li><strong>Ikukulong ka</strong> kung may legal na asawa na magde-demanda.</li>
+                                <li><strong>Maaaring masaktan ka</strong> kapag nasira ang "polygamous setup".</li>
+                                <li><strong>Hindi garantisado ang "tapat na pagmamahal"</strong> sa maraming tao.</li>
+                            </ul>
+                            <button class="voice-button" onclick="speakText('Ang mga risk ng polygamy at concubinage ay kinabibilangan ng pagkakakulong kung may legal na asawa na nagdedemanda, posibilidad na masaktan kapag nasira ang setup, at hindi garantisadong tapat na pagmamahal sa maraming tao.')">Ibosesen</button>
+                        </td>
+                        <td class="image-cell">
+                            <img src="https://picsum.photos/seed/risks1/400/300.jpg" alt="Risks Visual" class="risks-image">
+                        </td>
+                        <td>
+                            <button class="voice-button" onclick="showDetails('risks')">Ipakita Detalye</button>
+                        </td>
+                    </tr>
+
+                    <!-- True or False Section -->
+                    <tr data-section="truefalse">
+                        <td><span class="section-title">Tama o Mali?</span></td>
+                        <td>
+                            <p>✅ <strong>Malinaw na hindi legal ang polygamy.</strong></p>
+                            <p>❌ <strong>Hindi tama na gumamit ng polygamy para "makamove on."</strong> Ito ay pagtakas sa sakit, hindi solusyon.</p>
+                            <button class="voice-button" onclick="speakText('Tama na malinaw na hindi legal ang polygamy. Mali na gamitin ang polygamy para makamove on dahil ito ay pagtakas sa sakit, hindi solusyon.')">Ibosesen</button>
+                        </td>
+                        <td class="image-cell">
+                            <img src="https://picsum.photos/seed/truefalse1/400/300.jpg" alt="True or False Visual" class="truefalse-image">
+                        </td>
+                        <td>
+                            <button class="voice-button" onclick="showDetails('truefalse')">Ipakita Detalye</button>
+                        </td>
+                    </tr>
+
+                    <!-- Solutions Section -->
+                    <tr data-section="solutions">
+                        <td><span class="section-title">Solusyon: Legal at Emosyonal na Lunas</span></td>
+                        <td>
+                            <ol style="padding-left: 20px;">
+                                <li><strong>Legal Safety:</strong> Kumuha ng Annulment/Legal Separation bago pumasok sa bagong relasyon.</li>
+                                <li><strong>Emotional Healing:</strong> Mag-therapy para sa trauma sa nakaraan.</li>
+                                <li><strong>Healthy Relationships:</strong> Pumili ng "Live-in Setup" kung gusto mo ng multiple partners.</li>
+                            </ol>
+                            <button class="voice-button" onclick="speakText('Ang solusyon ay kinabibilangan ng legal safety tulad ng annulment o legal separation, emotional healing sa pamamagitan ng therapy, at healthy relationships sa pamamagitan ng live-in setup kung gusto mo ng multiple partners.')">Ibosesen</button>
+                        </td>
+                        <td class="image-cell">
+                            <img src="https://picsum.photos/seed/solutions1/400/300.jpg" alt="Solutions Visual" class="solutions-image">
+                        </td>
+                        <td>
+                            <button class="voice-button" onclick="showDetails('solutions')">Ipakita Detalye</button>
+                        </td>
+                    </tr>
+
+                    <!-- Advice Section -->
+                    <tr data-section="advice">
+                        <td><span class="section-title">Konseho Para Sa Iyo</span></td>
+                        <td>
+                            <blockquote style="border-left: 4px solid #667eea; padding-left: 15px; margin: 15px 0;">
+                                "Ang tunay na 'move on' ay hindi paghahanap ng 'bagong ex.' Ito ay pagharap sa trauma at pagmamahal sa sarili nang higit pa sa sinuman. Ang polygamy ay hindi sagot – ito ay pagtakas sa takot na maging mag-isa."
+                            </blockquote>
+                            <button class="voice-button" onclick="speakText('Ang tunay na move on ay hindi paghahanap ng bagong ex. Ito ay pagharap sa trauma at pagmamahal sa sarili nang higit pa sa sinuman. Ang polygamy ay hindi sagot, ito ay pagtakas sa takot na maging mag-isa.')">Ibosesen</button>
+                        </td>
+                        <td class="image-cell">
+                            <img src="https://picsum.photos/seed/advice1/400/300.jpg" alt="Advice Visual" class="advice-image">
+                        </td>
+                        <td>
+                            <button class="voice-button" onclick="showDetails('advice')">Ipakita Detalye</button>
+                        </td>
+                    </tr>
+
+                    <!-- Final Note Section -->
+                    <tr data-section="finalnote">
+                        <td><span class="section-title">Final Note</span></td>
+                        <td>
+                            <p><strong>Ang 'safe' ay nasa sarili mo.</strong> Huwag ikaw ang magpatawag ng "kahihiyan" sa sarili mo.</p>
+                            <p><strong>Kung handa ka na sa tunay na pagbabago,</strong> humingi ng tulong sa abogado at therapist.</p>
+                            <p><strong>Nandito ako para suportahan ka nang walang paghuhusga.</strong> 💙</p>
+                            <button class="voice-button" onclick="speakText('Ang safe ay nasa sarili mo. Huwag ikaw ang magpatawag ng kahihiyan sa sarili mo. Kung handa ka na sa tunay na pagbabago, humingi ng tulong sa abogado at therapist. Nandito ako para suportahan ka nang walang paghuhusga.')">Ibosesen</button>
+                        </td>
+                        <td class="image-cell">
+                            <img src="https://picsum.photos/seed/finalnote1/400/300.jpg" alt="Final Note Visual" class="finalnote-image">
+                        </td>
+                        <td>
+                            <button class="voice-button" onclick="showDetails('finalnote')">Ipakita Detalye</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <footer>
+            <p>&copy; 2023 Edukasyong Legal | Lahat ng karapatan ay napreserba</p>
+        </footer>
+    </div>
+
+    <script>
+        // Image Change Functionality
+        function showDetails(section) {
+            const images = document.querySelectorAll(`.${section}-image`);
+            images.forEach(img => {
+                // Apply visual effects
+                img.classList.add('color-cycle');
+                
+                // Change image after 2 seconds
+                setTimeout(() => {
+                    const randomSeed = Math.floor(Math.random() * 1000);
+                    img.src = `https://picsum.photos/seed/${section}${randomSeed}/400/300.jpg`;
+                    
+                    // Add glow effect
+                    img.classList.add('glow-effect');
+                    
+                    // Remove effects after 4 seconds
+                    setTimeout(() => {
+                        img.classList.remove('color-cycle');
+                        img.classList.remove('glow-effect');
+                    }, 4000);
+                }, 2000);
+            });
+        }
+
+        // Text-to-Speech Functionality
+        function speakText(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'tl-PH'; // Tagalog language setting
+                utterance.rate = 0.9; // Slightly slower rate for better understanding
+                utterance.pitch = 1;
+                
+                // Cancel any ongoing speech
+                speechSynthesis.cancel();
+                
+                // Speak the text
+                speechSynthesis.speak(utterance);
+            } else {
+                alert('Sorry, your browser does not support text-to-speech.');
+            }
+        }
+
+        // Auto-start color cycling for all images
+        document.addEventListener('DOMContentLoaded', () => {
+            const allImages = document.querySelectorAll('.image-cell img');
+            allImages.forEach(img => {
+                setInterval(() => {
+                    const randomSeed = Math.floor(Math.random() * 1000);
+                    img.src = `https://picsum.photos/seed/auto${randomSeed}/400/300.jpg`;
+                }, 8000); // Change every 8 seconds
+            });
+        });
+
+        // Add click event listeners to rows
+        document.querySelectorAll('tr[data-section]').forEach(row => {
+            row.addEventListener('click', function(e) {
+                // Prevent triggering when clicking buttons
+                if (!e.target.matches('button')) {
+                    const section = this.dataset.section;
+                    showDetails(section);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
